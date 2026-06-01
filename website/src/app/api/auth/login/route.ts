@@ -1,10 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
-  ensureAdmin,
   verifyPassword,
   signToken,
-  setSessionCookie,
 } from "@/lib/auth";
+import { ensureAdmin, setSessionCookie } from "@/lib/auth-db";
 import { queryOne } from "@/lib/db";
 
 interface User {

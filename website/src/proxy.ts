@@ -6,7 +6,7 @@ import { verifyTokenFromCookie } from "@/lib/auth";
  * - 已登录：放行
  * - 未登录或 token 无效：重定向到 /admin/login
  */
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // 只拦截 /admin 下的页面路由，放过 API 和静态资源
