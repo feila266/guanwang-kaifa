@@ -1,0 +1,220 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "盈谊安环" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "盈谊安环" [ref=e6]
+      - generic [ref=e7]:
+        - link "18761936050" [ref=e8] [cursor=pointer]:
+          - /url: tel:18761936050
+          - img [ref=e9]
+          - text: "18761936050"
+        - button [ref=e11]:
+          - img [ref=e12]
+  - main [ref=e13]:
+    - region "关于我们" [ref=e14]:
+      - generic [ref=e16]:
+        - heading "深耕 EHS 领域 6 年，1000+ 企业的合规伙伴" [level=1] [ref=e17]
+        - paragraph [ref=e18]: 高新技术企业认定 · 18 项专利技术 · 18 项软件著作权 · 覆盖电子/化工/机械/新能源/纺织 5 大行业
+    - region "公司简介" [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - heading "苏州盈谊安环科技有限公司" [level=2] [ref=e22]
+          - paragraph [ref=e23]: 成立于 2019 年，总部位于苏州国家高新技术产业开发区，是专注于 EHS（环境、健康、安全）领域的技术服务型企业。围绕安全生产、环境保护、职业健康三大方向，为各类企事业单位提供专业、系统的一站式综合解决方案。
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - img [ref=e28]
+              - heading "托管式服务模式" [level=3] [ref=e30]
+            - paragraph [ref=e31]: 一个项目全流程覆盖
+            - paragraph [ref=e32]: 从咨询到落地不换团队
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - img [ref=e36]
+              - heading "跨专业复合团队" [level=3] [ref=e41]
+            - paragraph [ref=e42]: 环评工程师 + 工程设计师
+            - paragraph [ref=e43]: + 应急管理专家协同作业
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - img [ref=e47]
+              - heading "本地化快速响应" [level=3] [ref=e50]
+            - paragraph [ref=e51]: 立足苏州高新区
+            - paragraph [ref=e52]: 长三角区域全覆盖
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - term [ref=e55]: 服务企业
+            - definition [ref=e56]: 1000+
+            - definition [ref=e57]: 服务企业
+          - generic [ref=e58]:
+            - term [ref=e59]: 行业覆盖
+            - definition [ref=e60]: 5+
+            - definition [ref=e61]: 行业覆盖
+          - generic [ref=e62]:
+            - term [ref=e63]: 项目通过率
+            - definition [ref=e64]: 100%
+            - definition [ref=e65]: 项目通过率
+    - region "知识产权成果" [ref=e66]:
+      - generic [ref=e67]:
+        - heading "知识产权成果" [level=2] [ref=e69]
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - paragraph [ref=e72]: 18项
+            - paragraph [ref=e73]: 注册商标
+          - generic [ref=e74]:
+            - paragraph [ref=e75]: 7项
+            - paragraph [ref=e76]: 授权专利
+          - generic [ref=e77]:
+            - paragraph [ref=e78]: 18项
+            - paragraph [ref=e79]: 软件著作权
+    - region "发展历程" [ref=e80]:
+      - generic [ref=e81]:
+        - heading "发展历程" [level=2] [ref=e83]
+        - generic [ref=e86]:
+          - generic [ref=e89]:
+            - generic [ref=e90]: 2019年
+            - paragraph [ref=e91]: 创立于苏州高新区，首年即服务 50+ 制造业企业
+          - generic [ref=e94]:
+            - generic [ref=e95]: 2020年
+            - paragraph [ref=e96]: 服务客户突破百家，建立标准化 EHS 服务体系
+          - generic [ref=e99]:
+            - generic [ref=e100]: 2021年
+            - paragraph [ref=e101]: 自主废气治理专利技术投入项目应用
+          - generic [ref=e104]:
+            - generic [ref=e105]: 2022年
+            - paragraph [ref=e106]: 获评江苏省科技型中小企业，服务覆盖 3 大行业
+          - generic [ref=e109]:
+            - generic [ref=e110]: 2024年
+            - paragraph [ref=e111]: 服务客户突破千家，行业覆盖扩展至 5 大领域
+          - generic [ref=e114]:
+            - generic [ref=e115]: 2025年
+            - paragraph [ref=e116]: 获评国家高新技术企业，累计交付 1000+ EHS 项目
+    - region "企业文化" [ref=e117]:
+      - generic [ref=e118]:
+        - heading "企业文化" [level=2] [ref=e120]
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e124]
+            - heading "科技赋能安全生产" [level=3] [ref=e128]
+            - paragraph [ref=e129]: 以技术驱动安全管理升级，运用信息化手段提升安全管理效率与精准度。
+          - generic [ref=e130]:
+            - img [ref=e132]
+            - heading "专业护航环境保护与职业健康" [level=3] [ref=e135]
+            - paragraph [ref=e136]: 资深复合型团队，将环评工程师、环保工程设计师与应急管理专家整合在同一项目周期内。
+          - generic [ref=e137]:
+            - img [ref=e139]
+            - heading "以客户为中心" [level=3] [ref=e144]
+            - paragraph [ref=e145]: 提供可实施、可复核、可持续优化的解决方案，助力企业高质量发展。
+    - region "资质荣誉" [ref=e146]:
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - heading "资质荣誉" [level=2] [ref=e149]
+          - paragraph [ref=e150]: 权威认证，专业可信赖
+        - generic [ref=e151]:
+          - figure "高新技术企业 国家认定" [ref=e152]:
+            - img "高新技术企业证书" [ref=e154]
+            - generic [ref=e155]:
+              - heading "高新技术企业" [level=3] [ref=e156]
+              - paragraph [ref=e157]: 国家认定
+          - figure "江苏省民营科技企业 专业化发展路径" [ref=e158]:
+            - img "江苏省民营科技企业证书" [ref=e160]
+            - generic [ref=e161]:
+              - heading "江苏省民营科技企业" [level=3] [ref=e162]
+              - paragraph [ref=e163]: 专业化发展路径
+          - figure "环境影响评价资质 专业资质认证" [ref=e164]:
+            - img "环境影响评价资质证书" [ref=e166]
+            - generic [ref=e167]:
+              - heading "环境影响评价资质" [level=3] [ref=e168]
+              - paragraph [ref=e169]: 专业资质认证
+    - region "客户评价" [ref=e170]:
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - heading "客户怎么说" [level=2] [ref=e173]
+          - paragraph [ref=e174]: 来自真实项目的服务反馈
+        - generic [ref=e175]:
+          - blockquote [ref=e176]:
+            - img [ref=e177]
+            - paragraph [ref=e180]: “盈谊安环帮我们从零搭建了整套职业卫生管理体系，现在车间环境明显改善，员工的健康意识也提高了很多。”
+            - generic [ref=e181]:
+              - paragraph [ref=e182]: 昆山某机械制造企业
+              - paragraph [ref=e183]: 职业卫生咨询项目
+          - blockquote [ref=e184]:
+            - img [ref=e185]
+            - paragraph [ref=e188]: “选择盈谊安环做 EHS 综合服务是最正确的决定，一个团队覆盖三大板块，沟通效率极高。从建厂到投产，EHS 方面没有出过任何问题。”
+            - generic [ref=e189]:
+              - paragraph [ref=e190]: 苏州某新能源科技企业
+              - paragraph [ref=e191]: EHS 综合咨询项目
+          - blockquote [ref=e192]:
+            - img [ref=e193]
+            - paragraph [ref=e196]: “盈谊安环帮我们找到了废水处理的关键问题所在，改造方案性价比很高，没有大拆大建就解决了达标排放的问题。”
+            - generic [ref=e197]:
+              - paragraph [ref=e198]: 吴江某纺织印染企业
+              - paragraph [ref=e199]: 废水治理项目
+    - region "了解更多" [ref=e200]:
+      - generic [ref=e201]:
+        - heading "想了解我们能为你做什么？" [level=2] [ref=e202]
+        - paragraph [ref=e203]: 从环评到安全标准化，盈谊安环提供一站式 EHS 综合服务
+        - generic [ref=e204]:
+          - link "查看服务方案" [ref=e205] [cursor=pointer]:
+            - /url: /services
+            - text: 查看服务方案
+            - img [ref=e206]
+          - link "致电咨询：18761936050" [ref=e208] [cursor=pointer]:
+            - /url: tel:18761936050
+  - contentinfo [ref=e209]:
+    - generic [ref=e211]:
+      - generic [ref=e212]:
+        - img "盈谊安环" [ref=e214]
+        - paragraph [ref=e215]: 企业 EHS 综合服务伙伴，围绕安全生产、环境保护、职业健康三大方向，提供专业、系统的一站式综合解决方案。
+      - generic [ref=e216]:
+        - heading "快速导航" [level=3] [ref=e217]
+        - list [ref=e218]:
+          - listitem [ref=e219]:
+            - link "关于我们" [ref=e220] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e221]:
+            - link "产品服务" [ref=e222] [cursor=pointer]:
+              - /url: /services
+          - listitem [ref=e223]:
+            - link "案例展示" [ref=e224] [cursor=pointer]:
+              - /url: /cases
+          - listitem [ref=e225]:
+            - link "新闻动态" [ref=e226] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e227]:
+            - link "人才招聘" [ref=e228] [cursor=pointer]:
+              - /url: /recruitment
+          - listitem [ref=e229]:
+            - link "联系我们" [ref=e230] [cursor=pointer]:
+              - /url: /contact
+      - generic [ref=e231]:
+        - heading "核心服务" [level=3] [ref=e232]
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "安全生产咨询" [ref=e235] [cursor=pointer]:
+              - /url: /services#safety
+          - listitem [ref=e236]:
+            - link "环境保护咨询" [ref=e237] [cursor=pointer]:
+              - /url: /services#environment
+          - listitem [ref=e238]:
+            - link "职业健康咨询" [ref=e239] [cursor=pointer]:
+              - /url: /services#health
+      - generic [ref=e240]:
+        - heading "联系方式" [level=3] [ref=e241]
+        - list [ref=e242]:
+          - listitem [ref=e243]:
+            - img [ref=e244]
+            - text: 苏州高新区竹园路209号4号楼20层2007-14
+          - listitem [ref=e247]:
+            - link "18761936050" [ref=e248] [cursor=pointer]:
+              - /url: tel:18761936050
+              - img [ref=e249]
+              - text: "18761936050"
+          - listitem [ref=e251]:
+            - img [ref=e252]
+            - link "18662147687@163.com" [ref=e255] [cursor=pointer]:
+              - /url: mailto:18662147687@163.com
+    - generic [ref=e257]:
+      - paragraph [ref=e258]: © 2026 苏州盈谊安环科技有限公司 版权所有
+      - paragraph [ref=e259]: 皖ICP备20005720号
+  - button "Open Next.js Dev Tools" [ref=e265] [cursor=pointer]:
+    - img [ref=e266]
